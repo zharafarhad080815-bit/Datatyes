@@ -1,0 +1,12 @@
+A=5.5
+print(A,"is of type",type(A))
+B=int(A)
+print(B,"is of type",type(B))
+C=str(A)
+print(C,"is of type",type(C))
+D=float(B)
+print(D,"is of type",type(D))
+E=bool(B)
+print(E,"is of type",type(E))
+F=bool(0)
+print(F,"is of type",type(F))
